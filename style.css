@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-color: paleturquoise;
+    line-height: 1.6;
+    border: 15px solid black;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 40px 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.Hero-section {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.text {
+    font-size: 18px;
+    align-self: flex-end;
+    margin-top: 5px;
+}
+
+.img {
+    width: 300px;
+    height: 400px;
+}
+
+.founder-title {
+    font-size: 50px;
+    margin-top: 20px;
+}
+.container .paragraph {
+    font-size: 20px;
+    margin-top: 15px;
+    text-align: justify;
+    line-height: 1.6;
+    margin: 20px 0;
+
+}
+.container .biographies {
+    font-size: 18px;
+    margin-top: 10px;
+    text-align: justify;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
